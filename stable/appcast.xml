@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>Make Work Agent</title><item>
-<title>Make Work Agent 1.10.0 (64)</title>
-<pubDate>Mon, 21 Dec 2026 02:18:35 GMT</pubDate>
-<sparkle:version>64</sparkle:version>
+<title>Make Work Agent 1.10.0 (65)</title>
+<pubDate>Mon, 21 Dec 2026 14:05:13 GMT</pubDate>
+<sparkle:version>65</sparkle:version>
 <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<enclosure url="https://github.com/make-work/agent/releases/download/v1.10.0-b64-0c1b178b/MakeWork-signed.zip" length="270768320" type="application/octet-stream" sparkle:installationType="application" sparkle:edSignature="cs+IYxHwkHTwwYoJeTi/edL0L7JaLzztv9uy3CGYR4hTSlYoRDMADf5eQrYR9m9lN7GYfd8knWdA39+2UxeDBQ=="/>
+<enclosure url="https://github.com/make-work/agent/releases/download/v1.10.0-b65-91a8498e/MakeWork-signed.zip" length="270825262" type="application/octet-stream" sparkle:installationType="application" sparkle:edSignature="AGwNOackhRa0Urw/hdr4Wne1t6zMnOygi3m569HTT3/9otGWLYlFSRmi08xWuTg/1HMbSwDLOOoIQvxVVbzWCA=="/>
 </item></channel></rss>
 <!-- sparkle-signatures:
-edSignature: pvxyy0bNAr8g54p+dDavFRDysj8wyIj78zFeqLd9elX2wBoZyP50kNHdGQvtBeuCBdngLtp9p5Ve3Ew5EyIoAg==
+edSignature: EXPLej42aprQ+ObBEIXJygiACMm1tjNSTe+Q0qWeFplM90JXLiPsp7wgM5D75QrmQ3/T9v31IFy0MwIZwZqtDw==
 length: 771
 -->
