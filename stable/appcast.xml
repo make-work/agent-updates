@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>Minibrain Agent</title><item>
-<title>Minibrain Agent 1.10.0 (70)</title>
-<pubDate>Wed, 23 Dec 2026 15:00:55 GMT</pubDate>
-<sparkle:version>70</sparkle:version>
+<title>Minibrain Agent 1.10.0 (71)</title>
+<pubDate>Thu, 24 Dec 2026 14:06:13 GMT</pubDate>
+<sparkle:version>71</sparkle:version>
 <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<enclosure url="https://github.com/make-work/agent/releases/download/v1.10.0-b70-bb8f6f11/MakeWork-signed.zip" length="271643599" type="application/octet-stream" sparkle:installationType="application" sparkle:edSignature="/VjzUzvQRUhxvTZlreBT19c/DaC+z/BsAy9EMRFxmH7xncGtaMatZXfvvwRGdJQHr8RtVUYTX4hZgHiQDReMBg=="/>
+<enclosure url="https://github.com/make-work/agent/releases/download/v1.10.0-b71-09370b30/MakeWork-signed.zip" length="271518791" type="application/octet-stream" sparkle:installationType="application" sparkle:edSignature="lG7fcouV379QPs3rLjByXPJ8dOnu3qdx4GwMQ3kifQ/KXoYwEV0PnFvzKXnx9glRi/05RZzq4D+jKqWcfk05Bw=="/>
 </item></channel></rss>
 <!-- sparkle-signatures:
-edSignature: dfRQb96EyR/SdIop1fuCW838tTMf2nC39qPleXZ7d8+wMF/vkptuw3wxxzaY93rhcz1LRUEVlgWFuza1KjpUAw==
+edSignature: bMPuOI2ZgOTuymtVnADOuifILlDuCLRgnaxPt/smIH70s72ke1oH7yiLfaIFpDLi1t8HL9DP5aIrV/zxo7QpBw==
 length: 771
 -->
