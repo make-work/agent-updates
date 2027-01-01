@@ -3,13 +3,12 @@
 <channel><title>minibrain Agent</title><item>
 <title>minibrain Agent 90 (build 91)</title>
 <pubDate>Thu, 31 Dec 2026 16:06:43 GMT</pubDate>
-<sparkle:channel>alpha</sparkle:channel>
 <sparkle:version>91</sparkle:version>
 <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <enclosure url="https://github.com/make-work/agent/releases/download/v1.10.0-b90.1-3cad2be5/MakeWork-signed.zip" length="239331860" type="application/octet-stream" sparkle:installationType="application" sparkle:edSignature="UKmR5jwiJq/wmBo1qrBXWlu3Uy4XNzRltUr3bhN1GwHPlITwtiJlD/SrBpNEi5/dOc9Itzt6C+u0ATK+qHqMCg=="/>
 </item></channel></rss>
 <!-- sparkle-signatures:
-edSignature: v2dy3EkTNK7GIjnul26axBzJOGXiM0MDtOLG9CJmjiuSk2LqN0964WxqRPf/LbHH3OvDous2nYpBV29OeesQCg==
-length: 816
+edSignature: B3Wa69y5B40lGeXBeLxsSMJGHKqExsoRlR7hcZ2KojqR2V87wPJQENJRsF30shrnrqpioDZbOE4XAoi8XDuHDg==
+length: 775
 -->
